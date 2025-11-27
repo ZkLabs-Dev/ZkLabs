@@ -1,2 +1,2 @@
 # ZkLabs
-Execute anything on Solana only when private conditions are proven
+Privacy automation, verifiable execution, zk-powered workflows, and next-gen tools for Solana developers, traders, and creators.
